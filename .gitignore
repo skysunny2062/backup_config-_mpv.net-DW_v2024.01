@@ -1,0 +1,5 @@
+*
+!.gitignore
+!k7sfunc.py
+!portable_config/
+!portable_config/**
